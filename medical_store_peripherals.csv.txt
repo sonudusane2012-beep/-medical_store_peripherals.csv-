@@ -1,0 +1,15 @@
+QUESTION - 1
+
+<p>Build a file named 'medical_store_peripherals.csv' for the fictional Shree Krishna Medical Store, Maninagar, covering every peripheral attached to your own PC or laptop (at least 4, such as keyboard, mouse, display, webcam, headset or printer), with the columns device_name as shown in Device Manager, interface (USB-A, USB-C, HDMI, 3.5 mm, Bluetooth or Wi-Fi) and type (input, output or imaging). Hint: Device Manager > View > Devices by connection shows each device's port; on Linux use `lsusb -t`. Constraint: List only devices that are physically present.</p>
+
+
+medical_store_peripherals.csv
+
+device name, interface, type
+Hy-UXGA(6CS)- Camera, ,imaging
+HID Keyboard Device, ,input
+Standard PS/2 Keyboard ,,input
+HID-compliant mouse, ,input
+Integrated Monitor, ,output
+Bluetooth Keyboard , Bluetooth ,input
+Bluetooth Mouse, Blue tooth, input
